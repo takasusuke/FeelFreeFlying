@@ -108,3 +108,8 @@ M1が面白くないなら企画自体を中止する。この2つは順序を�
   用Editorスクリプトの実装、`Builds/ExportOptions.plist`作成、App Store ConnectでのApp手動登録）
 - App Store ConnectのApp登録はAPIから作成不可（Appsリソースはどのロールのキーでも403）と確認済み。
   Web UIでの手動登録が必須
+
+## 検証・製品方針・設計・セキュリティ（参照）
+
+- 実装後の確認手順は[`.claude/skills/verify/SKILL.md`](.claude/skills/verify/SKILL.md)（`/verify`）
+- 製品の物差し・設計原則・守るものは[`docs/PRODUCT.md`](docs/PRODUCT.md)・[`docs/DESIGN.md`](docs/DESIGN.md)・[`docs/SECURITY.md`](docs/SECURITY.md)
